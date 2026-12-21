@@ -50,9 +50,9 @@ Un modèle random forest attribue à chaque équipement un score de risque. Éva
 | Pannes détectées | 55 sur 68 (**recall 81 %**) |
 | Alertes justifiées | 55 sur 59 (**precision 93 %**) |
 | Fausses alertes | 4 |
-|![Maintenance prédictive](dashboard/captures/Page3.png)
-|![Facteur de risque](dashboard/captures/Page2.png)
-|![Rapport maintenance](dashboard/captures/Page1.png) 
+|![Maintenance prédictive](maintenance-prédictive/dashboard/captures/Page3.png)
+|![Facteur de risque](maintenance-prédictive/dashboard/captures/Page2.png)
+|![Rapport maintenance](maintenance-prédictive/dashboard/captures/Page1.png) 
 
 Avec des coûts fictifs de 5 000 € par panne imprévue et 500 € par inspection, la maintenance prédictive ramène le coût de 340 K€ à 94,5 K€ sur cet échantillon (économie estimée : 245,5 K€).
 
